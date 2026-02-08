@@ -1,0 +1,94 @@
+.about-section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', sans-serif;
+  color: #222;
+}
+
+.about-section h1 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #2e7d32; /* green theme */
+}
+
+.about-intro {
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 50px;
+  color: #555;
+}
+
+.about-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Card styling */
+.about-card {
+  background: linear-gradient(145deg, #e8f5e9, #c8e6c9); /* subtle gradient */
+  padding: 30px 25px;
+  border-radius: 15px;
+  flex: 1 1 300px;
+  max-width: 350px;
+  box-shadow: 0 8px 25px rgba(46, 125, 50, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Floating hover effect */
+.about-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(46, 125, 50, 0.4);
+}
+
+/* Icon styling */
+.card-icon {
+  font-size: 40px;
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
+
+/* Heading inside card */
+.about-card h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #1b5e20;
+}
+
+/* Paragraphs and list */
+.about-card p,
+.about-card ul {
+  font-size: 16px;
+  color: #333;
+}
+
+.about-card ul {
+  padding-left: 20px;
+}
+
+.about-card ul li {
+  margin-bottom: 8px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .about-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-card {
+    max-width: 90%;
+  }
+}
+
+[data-aos] {
+  opacity: 1 !important; /* AOS will animate opacity */
+}
