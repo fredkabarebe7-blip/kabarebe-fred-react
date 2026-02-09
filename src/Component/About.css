@@ -1,24 +1,28 @@
 .about-section {
-  padding: 60px 20px;
-  max-width: 1100px;
+  padding: 80px 30px;
+  max-width: 1200px;
   margin: 0 auto;
-  font-family: 'Segoe UI', sans-serif;
-  color: #222;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  color: #2d3436;
 }
 
 .about-section h1 {
   text-align: center;
-  font-size: 42px;
-  margin-bottom: 20px;
-  color: #2e7d32; /* green theme */
+  font-size: 44px;
+  margin-bottom: 25px;
+  color: #667eea;
+  font-weight: 700;
 }
 
 .about-intro {
   text-align: center;
-  font-size: 18px;
-  line-height: 1.7;
-  margin-bottom: 50px;
-  color: #555;
+  font-size: 20px;
+  line-height: 1.8;
+  margin-bottom: 60px;
+  color: #636e72;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .about-cards {
@@ -30,43 +34,55 @@
 
 /* Card styling */
 .about-card {
-  background: linear-gradient(145deg, #e8f5e9, #c8e6c9); /* subtle gradient */
-  padding: 30px 25px;
-  border-radius: 15px;
+  background: white;
+  padding: 35px 30px;
+  border-radius: 20px;
   flex: 1 1 300px;
-  max-width: 350px;
-  box-shadow: 0 8px 25px rgba(46, 125, 50, 0.2);
-  transition: transform 0.3s, box-shadow 0.3s;
+  max-width: 380px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
   text-align: left;
   position: relative;
   overflow: hidden;
 }
 
+.about-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+}
+
 /* Floating hover effect */
 .about-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 15px 35px rgba(46, 125, 50, 0.4);
+  box-shadow: 0 20px 50px rgba(102, 126, 234, 0.25);
 }
 
 /* Icon styling */
 .card-icon {
-  font-size: 40px;
-  color: #2e7d32;
-  margin-bottom: 15px;
+  font-size: 48px;
+  margin-bottom: 20px;
+  display: block;
 }
 
 /* Heading inside card */
 .about-card h2 {
   font-size: 26px;
-  margin-bottom: 15px;
-  color: #1b5e20;
+  margin-bottom: 18px;
+  color: #764ba2;
+  font-weight: 600;
 }
 
 /* Paragraphs and list */
 .about-card p,
 .about-card ul {
   font-size: 16px;
-  color: #333;
+  color: #636e72;
+  line-height: 1.7;
 }
 
 .about-card ul {
@@ -74,7 +90,7 @@
 }
 
 .about-card ul li {
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 /* Responsive adjustments */
@@ -85,10 +101,10 @@
   }
 
   .about-card {
-    max-width: 90%;
+    max-width: 100%;
   }
-}
-
-[data-aos] {
-  opacity: 1 !important; /* AOS will animate opacity */
+  
+  .about-section h1 {
+    font-size: 32px;
+  }
 }

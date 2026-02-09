@@ -22,7 +22,7 @@ function Sidebar() {
         <div className="hamburger" onClick={() => setOpen(!open)}>
           ☰
         </div>
-        <h2 className="logo">UWIMBABAZI Jeanne</h2>
+        <h2 className="logo">Kabarebe fred</h2>
       </header>
 
       {/* SIDEBAR */}
